@@ -1,0 +1,16 @@
+{
+  "name": "product-tracker",
+  "version": "1.0.0",
+  "description": "SQLite-backed CLI to track products",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "product-tracker": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "commander": "^12.1.0"
+  }
+}
